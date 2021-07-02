@@ -28,21 +28,33 @@ NUMBER_OF_TESTS_UNITY=$((NUMBER_OF_TESTS_UNITY+1))
 }
 ```
 
-        if [ "$FINISHED_ALL_TESTS_UNITY" == "0" ]
-        then 
-                echo -n "$0:$2:$3:"
-        fi      
+O restante do código da função TEST_UNITY está condicionado pela variável TEST_IGNORE_UNITY ser igual a 0, pois caso
+contrário a função irá retornar na condicional apresentada acima. O restante da função está condicionado pela variável
+FINISHED_ALL_TESTS_UNITY que é igual a 0 se todos os testes da suíte de testes ainda não foram realizados. Assim, a função
+exibe o nome do programa principal da suíte de testes, o número da linha onde o teste foi chamado e o tipo de teste
+armazenados em $0, $2 e $3, respectivamente, como a seguir:
 
-        if [ "$1" == "0" ]
-        then 
-                echo -e "\033[42mPASS\033[m"
-        else    
-                NUMBER_OF_FAILURES_UNITY=$((NUMBER_OF_FAILURES_UNITY+1))
-                echo -e "\033[41mFAIL\033[m"
-        fi
+```sh
+if [ "$FINISHED_ALL_TESTS_UNITY" == "0" ]
+then 
+        echo -n "$0:$2:$3:"
+fi      
+```
 
-}
+Por fim, a função exibe PASS ou FAIL na tela, indicando se o teste passou ou não, a depender da variável
+$1 passada a função. Se $1 foi passada com um valor diferente de zero, oque indica que o teste falhou,
+TEST_UNITY incrementa o valor da variável global $NUMBER_OF_FAILURES_UNITY em uma unidade antes de exibir FAIL
+na tela do terminal.
 
+```sh
+if [ "$1" == "0" ]
+then 
+        echo -e "\033[42mPASS\033[m"
+else    
+        NUMBER_OF_FAILURES_UNITY=$((NUMBER_OF_FAILURES_UNITY+1))
+        echo -e "\033[41mFAIL\033[m"
+fi
+```
 
 ### RESULT_UNITY
 
