@@ -10,6 +10,8 @@ A biblioteca shellunity utiliza das seguintes variáveis globais:
 * FINISHED_ALL_TESTS_UNITY
 * TEST_IGNORE_UNITY, configura a função TEST_UNITY para ignorar todos os testes se estiver definida como 1, ou para realizar todos os testes se estiver definida como 0.
 
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
+
 ## Principais funções
 
 ### TEST_UNITY
@@ -28,6 +30,12 @@ NUMBER_OF_TESTS_UNITY=$((NUMBER_OF_TESTS_UNITY+1))
 }
 ```
 
+O resultado esperado deste trecho é como no exemplo a seguir:
+
+```sh
+./test_example.sh:38:TEST_PASS:IGNORED
+```
+
 O restante do código da função TEST_UNITY está condicionado pela variável TEST_IGNORE_UNITY ser igual a 0, pois caso
 contrário a função irá retornar na condicional apresentada acima. O restante da função está condicionado pela variável
 FINISHED_ALL_TESTS_UNITY que é igual a 0 se todos os testes da suíte de testes ainda não foram realizados. Assim, a função
@@ -41,8 +49,15 @@ then
 fi      
 ```
 
-Por fim, a função exibe PASS ou FAIL na tela, indicando se o teste passou ou não, a depender da variável
-$1 passada a função. Se $1 foi passada com um valor diferente de zero, oque indica que o teste falhou,
+O resultado esperado deste trecho de código é o seguinte:
+
+```sh
+./test_example.sh:49:TEST_ASSERT_EQUAL_STRING:
+./test_example.sh:33:TEST_ASSERT_EQUAL_STRING:
+```
+
+Por fim, a função exibe PASS ou FAIL após as informações exibidas acima, indicando se o teste passou ou não, a depender da variável
+$1 passada à função TEST_UNITY. Se $1 foi passada com um valor diferente de zero, oque indica que o teste falhou,
 TEST_UNITY incrementa o valor da variável global $NUMBER_OF_FAILURES_UNITY em uma unidade antes de exibir FAIL
 na tela do terminal.
 
@@ -55,6 +70,15 @@ else
         echo -e "\033[41mFAIL\033[m"
 fi
 ```
+
+O resultado completo é apresentado a seguir:
+
+```sh
+./test_example.sh:49:TEST_ASSERT_EQUAL_STRING:FAIL
+./test_example.sh:33:TEST_ASSERT_EQUAL_STRING:PASS
+```
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
 ### RESULT_UNITY
 
