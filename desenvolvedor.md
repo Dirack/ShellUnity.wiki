@@ -6,6 +6,24 @@
 
 ### RESULT_UNITY
 
+Esta função é chamada ao final da execução da suíte de testes, como estabelecido utilizando o comando trap a seguir:
+
+```sh
+trap RESULT_UNITY exit
+```
+
+O objetivo da função RESULT_UNITY é exibir a contagem final dos casos de testes, apresentando o total dos
+testes realizados, os testes que falharam (se houver falha em algum teste) e o número de testes ignorados.
+Para tanto, a função utiliza os valores armazenados nas variáveis globais $NUMBER_OF_TESTS_UNITY, $NUMBER_OF_FAILURES_UNITY, e $NUMBER_OF_IGNORED_UNITY.
+
+As duas últimas linhas da função RESULT_UNITY, apresentadas a seguir, verificam se todos os testes passaram ou se algum teste falhou,
+e encerra com o status de execução 0 ou 1, respectivamente. Basta que um dos testes falhe para o status de execução retornado ser 1.
+
+```sh
+[ "$NUMBER_OF_FAILURES_UNITY" -eq "0" ] && TEST_UNITY 0 && exit 0
+TEST_UNITY 1 && exit 1
+```
+
 ## Variáveis globais
 
 NUMBER_OF_TESTS_UNITY="0"
