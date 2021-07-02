@@ -1,10 +1,8 @@
 # Documentação do desenvolvedor
 
-## Principais funções
-
 ## Variáveis globais
 
-A biblioteca shellunity utiliza das seguintes variáveis globais 
+A biblioteca shellunity utiliza das seguintes variáveis globais: 
 
 * NUMBER_OF_TESTS_UNITY, armazena o número total de testes realizados.
 * NUMBER_OF_FAILURES_UNITY, armazena o número total de testes que falharam.
@@ -12,7 +10,39 @@ A biblioteca shellunity utiliza das seguintes variáveis globais
 * FINISHED_ALL_TESTS_UNITY
 * TEST_IGNORE_UNITY, configura a função TEST_UNITY para ignorar todos os testes se estiver definida como 1, ou para realizar todos os testes se estiver definida como 0.
 
+## Principais funções
+
 ### TEST_UNITY
+
+Esta é a principal função da biblioteca shellunity e que manipula as variáveis globais com os contadores dos testes
+realizados, que falharam e os ignorados. A cada chamada a esta função, o número total de testes em $NUMBER_OF_TESTS_UNITY
+é incrementado uma unidade. Se a variável $TEST_IGNORE_UNITY estiver configurada igual a 1, o teste é ignorado e a função
+incrementa o número de testes ignorados em $NUMBER_OF_IGNORED_UNITY e retorna. Esta lógica é implementada nas linhas a seguir:
+
+```sh
+NUMBER_OF_TESTS_UNITY=$((NUMBER_OF_TESTS_UNITY+1))
+[ "$TEST_IGNORE_UNITY" == "1" ] && {
+        NUMBER_OF_IGNORED_UNITY=$((NUMBER_OF_IGNORED_UNITY+1))
+        echo -e "$0:$2:$3:\033[43mIGNORED\033[m"
+        return
+}
+```
+
+        if [ "$FINISHED_ALL_TESTS_UNITY" == "0" ]
+        then 
+                echo -n "$0:$2:$3:"
+        fi      
+
+        if [ "$1" == "0" ]
+        then 
+                echo -e "\033[42mPASS\033[m"
+        else    
+                NUMBER_OF_FAILURES_UNITY=$((NUMBER_OF_FAILURES_UNITY+1))
+                echo -e "\033[41mFAIL\033[m"
+        fi
+
+}
+
 
 ### RESULT_UNITY
 
