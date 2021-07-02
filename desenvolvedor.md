@@ -10,11 +10,13 @@ a 0 os testes são realizados. O funcionamento da função ocorre como no exempl
 
 ```sh
 TEST_IGNORE on # Ligar a chave para ignorar testes
-#... testes a seguir são ignorados
-#... teste ignorado
-#... teste ignorado
+TEST_ASSERT_TRUE "2==2" #... testes ignorado
+TEST_ASSERT_FALSE "2==3" #... teste ignorado
+TEST_ASSERT_FALSE "3==3" #... teste ignorado
 TEST_IGNORE off # Desligar a chave para ignorar testes
-#... testes a seguir serão realizados
+# Os testes a seguir serão realizados
+TEST_ASSERT_TRUE "2==2" #... testes realizado
+TEST_ASSERT_FALSE "3==3" #... teste realizado
 ```
 
 TEST_MESSAGE(){
