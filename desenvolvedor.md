@@ -2,6 +2,16 @@
 
 ## Principais funções
 
+## Variáveis globais
+
+A biblioteca shellunity utiliza das seguintes variáveis globais 
+
+* NUMBER_OF_TESTS_UNITY, armazena o número total de testes realizados.
+* NUMBER_OF_FAILURES_UNITY, armazena o número total de testes que falharam.
+* NUMBER_OF_IGNORED_UNITY, armazena o número total de testes ignorados
+* FINISHED_ALL_TESTS_UNITY
+* TEST_IGNORE_UNITY, configura a função TEST_UNITY para ignorar todos os testes se estiver definida como 1, ou para realizar todos os testes se estiver definida como 0.
+
 ### TEST_UNITY
 
 ### RESULT_UNITY
@@ -14,23 +24,23 @@ trap RESULT_UNITY exit
 
 O objetivo da função RESULT_UNITY é exibir a contagem final dos casos de testes, apresentando o total dos
 testes realizados, os testes que falharam (se houver falha em algum teste) e o número de testes ignorados.
-Para tanto, a função utiliza os valores armazenados nas variáveis globais $NUMBER_OF_TESTS_UNITY, $NUMBER_OF_FAILURES_UNITY, e $NUMBER_OF_IGNORED_UNITY.
+Para tanto, a função utiliza os valores armazenados nas variáveis globais $NUMBER_OF_TESTS_UNITY, $NUMBER_OF_FAILURES_UNITY, e $NUMBER_OF_IGNORED_UNITY. O resultado esperado a seguir:
 
-As duas últimas linhas da função RESULT_UNITY, apresentadas a seguir, verificam se todos os testes passaram ou se algum teste falhou,
-e encerra com o status de execução 0 ou 1, respectivamente. Basta que um dos testes falhe para o status de execução retornado ser 1.
+```sh
+-----------------------
+16 Tests 7 Failures 2 Ignored
+FAIL
+```
+
+As duas últimas linhas da função RESULT_UNITY, apresentadas a seguir, servem para
+verificar se todos os testes passaram ou se algum teste falhou,
+fazer a chamada à função TEST_UNITY para imprimir FAIL ou SUCCES na tela
+e encerrar com o status de execução 0 ou 1, respectivamente. Basta que um dos testes falhe para o status de execução retornado ser 1.
 
 ```sh
 [ "$NUMBER_OF_FAILURES_UNITY" -eq "0" ] && TEST_UNITY 0 && exit 0
 TEST_UNITY 1 && exit 1
 ```
-
-## Variáveis globais
-
-NUMBER_OF_TESTS_UNITY="0"
-NUMBER_OF_FAILURES_UNITY="0"
-NUMBER_OF_IGNORED_UNITY="0"
-FINISHED_ALL_TESTS_UNITY="0"
-TEST_IGNORE_UNITY="0"
 
 ## Asserções básicas
 
