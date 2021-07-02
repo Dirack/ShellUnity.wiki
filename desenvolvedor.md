@@ -2,12 +2,12 @@
 
 ## Variáveis globais
 
-A biblioteca shellunity utiliza das seguintes variáveis globais: 
+A biblioteca shellunity utiliza as seguintes variáveis globais: 
 
 * NUMBER_OF_TESTS_UNITY, armazena o número total de testes realizados.
 * NUMBER_OF_FAILURES_UNITY, armazena o número total de testes que falharam.
 * NUMBER_OF_IGNORED_UNITY, armazena o número total de testes ignorados
-* FINISHED_ALL_TESTS_UNITY
+* FINISHED_ALL_TESTS_UNITY, variável de controle para indicar se os testes foram finalizados. Seu valor é igual a zero se ainda faltar testes para realizar.
 * TEST_IGNORE_UNITY, configura a função TEST_UNITY para ignorar todos os testes se estiver definida como 1, ou para realizar todos os testes se estiver definida como 0.
 
 [:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
