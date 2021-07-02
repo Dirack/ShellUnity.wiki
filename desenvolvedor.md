@@ -4,9 +4,14 @@
 
 ## Asserções básicas
 
-A função TEST_IGNORE é utilizada para ignorar um bloco de testes. Esta funciona por meio de uma chave "on/off" que altera
-a variável global TEST_IGNORE_UNITY. Quando esta variável é igual a 1 os testes são ignorados, quando esta variável é igual
-a 0 os testes são realizados. O funcionamento da função ocorre como no exemplo abaixo: 
+### TEST_IGNORE
+
+A função TEST_IGNORE é utilizada para ignorar um bloco de testes. Esta funciona por meio de uma chave "on/off"
+recebida através do parâmetro $1 que altera a variável global TEST_IGNORE_UNITY.
+Quando a variável TEST_IGNORE_UNITY é igual a 1 os testes são ignorados pela função principal
+TEST_UNITY, quando esta variável é igual
+a 0 os testes são realizados e considerados pela função TEST_UNITY.
+A utilização da função TEST_IGNORE ocorre como no exemplo de uso a seguir: 
 
 ```sh
 TEST_IGNORE on # Ligar a chave para ignorar testes
@@ -18,6 +23,25 @@ TEST_IGNORE off # Desligar a chave para ignorar testes
 TEST_ASSERT_TRUE "2==2" #... testes realizado
 TEST_ASSERT_FALSE "3==3" #... teste realizado
 ```
+
+Esta manipulação da variável global TEST_IGNORE_UNITY ocorre dentro de um bloco if simples a depender do
+parâmetro $1 passado a função TEST_IGNORE_UNITY. 
+
+```sh
+TEST_IGNORE(){
+        if [ "$1" == "on" ]
+        then
+                TEST_IGNORE_UNITY="1"
+        elif [ "$1" == "off" ]
+        then
+                TEST_IGNORE_UNITY="0"
+        fi
+}
+```
+
+
+***
+
 
 TEST_MESSAGE(){
 
