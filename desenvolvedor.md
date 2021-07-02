@@ -2,6 +2,18 @@
 
 ## Principais funções
 
+### TEST_UNITY
+
+### RESULT_UNITY
+
+## Variáveis globais
+
+NUMBER_OF_TESTS_UNITY="0"
+NUMBER_OF_FAILURES_UNITY="0"
+NUMBER_OF_IGNORED_UNITY="0"
+FINISHED_ALL_TESTS_UNITY="0"
+TEST_IGNORE_UNITY="0"
+
 ## Asserções básicas
 
 ### TEST_IGNORE
