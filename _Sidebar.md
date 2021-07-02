@@ -1,0 +1,6 @@
+* [HOME](https://github.com/Dirack/shellUnity/wiki)
+* [Histórico de versões](https://github.com/Dirack/shellUnity/wiki/historico#hist%C3%B3rico-de-vers%C3%B5es-changelog)
+* [Contribua](https://github.com/Dirack/shellUnity/wiki/contribua#como-contribuir-com-este-projeto)
+* [Sugestões e reportar bugs](https://github.com/Dirack/shellUnity/wiki/sugestoes-e-reportar-bugs)
+* [Autores](https://github.com/Dirack/shellUnity/wiki/Autores)
+* [Veja também](https://github.com/Dirack/shellUnity/wiki/veja-tambem#patrocine-este-projeto)
