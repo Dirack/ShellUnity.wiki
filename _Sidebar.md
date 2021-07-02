@@ -1,6 +1,8 @@
 * [HOME](https://github.com/Dirack/shellUnity/wiki)
 * [Histórico de versões](https://github.com/Dirack/shellUnity/wiki/historico#hist%C3%B3rico-de-vers%C3%B5es-changelog)
 * [Contribua](https://github.com/Dirack/shellUnity/wiki/contribua#como-contribuir-com-este-projeto)
+* [Documentação do usuário](https://github.com/Dirack/shellUnity/wiki/usuario#documenta%C3%A7%C3%A3o-do-usu%C3%A1rio)
+* [Documentação do desenvolvedor](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 * [Sugestões e reportar bugs](https://github.com/Dirack/shellUnity/wiki/sugestoes-e-reportar-bugs)
 * [Autores](https://github.com/Dirack/shellUnity/wiki/Autores)
 * [Veja também](https://github.com/Dirack/shellUnity/wiki/veja-tambem#patrocine-este-projeto)
