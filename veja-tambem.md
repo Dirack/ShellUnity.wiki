@@ -1,4 +1,4 @@
-## Patrocine este processo
+## Patrocine este projeto
 
 - [GPGEOF programa de patrocínio](https://apoia.se/gpgeof)
 
