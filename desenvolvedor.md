@@ -149,40 +149,51 @@ TEST_IGNORE(){
 
 ### TEST_MESSAGE
 
-TEST_MESSAGE(){
+Esta função exibe uma mensagem na tela do terminal durante os testes. Basta chamar a função e passar a mensagem a ser exibida.
+Como não há chamada à função TEST_UNITY, nenhum teste é contabilizado quando esta função é chamada. A saída esperada segue abaixo:
 
-        echo "$0:$BASH_LINENO:INFO: $1"
-}
+```sh
+./test_example.sh:24:INFO: Mensagem qualquer
+```
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
 ### TEST_FAIL
 
+Esta função faz o teste falhar quando chamada. Para tanto, ela chama TEST_UNITY internamente passando o status
+1 (teste falhou) como variável $1. A função TEST_FAIL a seguir:
+
+```sh
 TEST_FAIL(){
         TEST_UNITY 1 "$BASH_LINENO" "$FUNCNAME"
 }
+```
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
 ### TEST_FAIL_MESSAGE
 
-TEST_FAIL_MESSAGE(){
+Esta função faz o teste falhar semelhante a função TEST_FAIL, mas antes exibe uma mensagem de falha passada pelo usuário.
 
-        echo "$0:$BASH_LINENO:FAIL: $1"
-        TEST_UNITY 1 "$BASH_LINENO" "$FUNCNAME"
-}
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
 ### TEST_PASS
+
+Esta função faz o teste passar quando chamada. Para tanto, ela chama TEST_UNITY internamente passando o status
+0 (teste passou) como variável $1. A função TEST_PASS a seguir:
 
 TEST_PASS(){
 
         TEST_UNITY 0 "$BASH_LINENO" "$FUNCNAME"
 }
 
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
+
 ### TEST_PASS_MESSAGE
 
-TEST_PASS_MESSAGE(){
+Esta função faz o teste passar semelhante a função TEST_PASS, mas antes exibe uma mensagem passada pelo usuário.
 
-        echo "$0:$BASH_LINENO:PASS: $1"
-        TEST_UNITY 0 "$BASH_LINENO" "$FUNCNAME"
-
-}
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
 ## Asserções
 
