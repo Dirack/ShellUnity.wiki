@@ -207,6 +207,13 @@ Daí basta chamar a função TEST_UNITY com o status de execução 0 se $CONDITI
 
 ### TEST_ASSERT_NOT_EQUAL
 
+Esta função serve para verificar desigualdade entre dois números recebidos através de $1 e $2. Esta função funciona da mesma forma
+que a função TEST_ASSERT_EQUAL, porém a condição de verificação é a diferença '!=' e não a igualdade '==' entre os dois números passados.
+Daí basta chamar a função TEST_UNITY com o status de execução 0 se $CONDITION é 1 (Os números são diferentes) e 1 se $CONDITION é 0
+(os números são iguais).
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
+
 ### TEST_ASSERT_TRUE
 
 ### TEST_ASSERT_FALSE
