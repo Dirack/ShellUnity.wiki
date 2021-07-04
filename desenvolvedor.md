@@ -199,6 +199,12 @@ Esta função faz o teste passar semelhante a função TEST_PASS, mas antes exib
 
 ### TEST_ASSERT_EQUAL
 
+Esta função serve para verificar igualdade entre dois números recebidos através de $1 e $2. Internamente, esta comparação é
+realizada com a calculadora bc e retornada para a variável $CONDITION como 1 se os números são iguais e 0 se são diferentes.
+Daí basta chamar a função TEST_UNITY com o status de execução 0 se $CONDITION é 1 e 1 se $CONDITION é 0.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
+
 ### TEST_ASSERT_NOT_EQUAL
 
 ### TEST_ASSERT_TRUE
