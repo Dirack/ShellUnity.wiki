@@ -266,11 +266,39 @@ E daí retorna o status para a função TEST_UNITY, 0 se o diretório existir e 
 
 ### TEST_FILE_X
 
+Esta asserção serve para verificar se o arquivo possui permissão de execução a partir da seguinte condicional do shell:
+
+```sh
  [ -x "$1" ]
+```
+
+E daí retorna o status para a função TEST_UNITY, 0 se o arquivo tiver permissão de execução e 1 se o arquivo não tiver permissão de execução.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
 ### TEST_FILE_W
 
+Esta asserção serve para verificar se o arquivo possui permissão de escrita a partir da seguinte condicional do shell:
+
+```sh
+ [ -w "$1" ]
+```
+
+E daí retorna o status para a função TEST_UNITY, 0 se o arquivo tiver permissão de escrita e 1 se o arquivo não tiver permissão de escrita.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
+
 ### TEST_FILE_R
+
+Esta asserção serve para verificar se o arquivo possui permissão de leitura a partir da seguinte condicional do shell:
+
+```sh
+ [ -r "$1" ]
+```
+
+E daí retorna o status para a função TEST_UNITY, 0 se o arquivo tiver permissão de leitura e 1 se o arquivo não tiver permissão de leitura.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
 ### TEST_ISATTY
 
