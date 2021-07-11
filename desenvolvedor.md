@@ -228,11 +228,37 @@ Esta função funciona de modo semelhante a TEST_ASSERT_NOT_EQUAL, porém a cond
 
 ### TEST_ASSERT_EQUAL_STRING
 
+A verificação de strings é trivial em shell, basta utilizar a seguinte condicional:
+
+```sh
+[ "$1" == "$2" ]
+```
+
+E daí retornar o status para a função TEST_UNITY, 0 se forem iguais e 1 se forem diferentes.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
+
+## Asserções para arquivos
+
 ### TEST_FILE_FIND
+
+Verifica se o arquivo existe utilizando a seguinte condicional:
+
+```sh
+[ -f "$1" ]
+```
+
+E daí retorna o status para a função TEST_UNITY, 0 se o arquivo existir e 1 se o arquivo não existir.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
 ### TEST_DIR_FIND
 
+[ -d "$1" ]
+
 ### TEST_FILE_X
+
+ [ -x "$1" ]
 
 ### TEST_FILE_W
 
