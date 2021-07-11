@@ -7,6 +7,7 @@
   - [Principais funções](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#principais-fun%C3%A7%C3%B5es)
   - [Asserções básicas](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#asser%C3%A7%C3%B5es-b%C3%A1sicas)
   - [Asserções](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#asser%C3%A7%C3%B5es)
+  - [Asserções para arquivos e diretórios](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#asser%C3%A7%C3%B5es-para-arquivos-e-diret%C3%B3rios)
 * [Sugestões e reportar bugs](https://github.com/Dirack/shellUnity/wiki/sugestoes-e-reportar-bugs)
 * [Autores](https://github.com/Dirack/shellUnity/wiki/Autores)
 * [Veja também](https://github.com/Dirack/shellUnity/wiki/veja-tambem#patrocine-este-projeto)
