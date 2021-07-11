@@ -238,7 +238,7 @@ E daí retornar o status para a função TEST_UNITY, 0 se forem iguais e 1 se fo
 
 [:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
-## Asserções para arquivos
+## Asserções para arquivos e diretórios
 
 ### TEST_FILE_FIND
 
@@ -254,7 +254,15 @@ E daí retorna o status para a função TEST_UNITY, 0 se o arquivo existir e 1 s
 
 ### TEST_DIR_FIND
 
+Esta asserção verifica se o diretório existe utilizando a seguinte condicional do shell:
+
+```sh
 [ -d "$1" ]
+```
+
+E daí retorna o status para a função TEST_UNITY, 0 se o diretório existir e 1 se o diretório não existir.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
 ### TEST_FILE_X
 
