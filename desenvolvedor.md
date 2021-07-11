@@ -302,10 +302,60 @@ E daí retorna o status para a função TEST_UNITY, 0 se o arquivo tiver permiss
 
 ### TEST_ISATTY
 
+Esta asserção verifica se a stream de dados passada é um terminal a partir da seguinte condicional do shell:
+
+```sh
+ [ -t "$1" ]
+```
+
+E daí retorna o status para a função TEST_UNITY, 0 se a stream de dados for um terminal e 1 se a stream de dados não for um terminal.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
+
 ### TEST_FILE_NEWER
+
+Esta asserção verifica se o primeiro arquivo $1 é mais novo que o segundo arquivo $2 utilizando a seguinte condicional do shell:
+
+```sh
+[ "$1" -nt "$2" ]
+```
+
+E daí retorna o status para a função TEST_UNITY, 0 se o primeiro arquivo for mais novo que o segundo e 1 se o primeiro arquivo não for mais novo que o segundo.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
 ### TEST_FILE_OLDER
 
+Esta asserção verifica se o primeiro arquivo $1 é mais velho que o segundo arquivo $2 utilizando a seguinte condicional do shell:
+
+```sh
+[ "$1" -ot "$2" ]
+```
+
+E daí retorna o status para a função TEST_UNITY, 0 se o primeiro arquivo for mais velho que o segundo e 1 se o primeiro arquivo não for mais velho que o segundo.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
+
 ### TEST_FILE_EQUAL
 
+Esta asserção verifica se o primeiro arquivo $1 é igual ao segundo arquivo $2 utilizando a seguinte condicional do shell:
+
+```sh
+[ "$1" -ef "$2" ]
+```
+
+E daí retorna o status para a função TEST_UNITY, 0 se o primeiro arquivo for igual ao segundo e 1 se o primeiro arquivo não for igual ao segundo.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
+
 ### TEST_FILE_EMPTY
+
+Esta asserção verifica se o arquivo passado está vazio utilizando a seguinte condicional do shell:
+
+```sh
+[ ! -s "$1" ]
+```
+
+E daí retorna o status para a função TEST_UNITY, 0 se o arquivo está vazio e 1 se o arquivo não está vazio.
+
+[:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
