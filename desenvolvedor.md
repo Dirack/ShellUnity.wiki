@@ -338,13 +338,13 @@ E daí retorna o status para a função TEST_UNITY, 0 se o primeiro arquivo for 
 
 ### TEST_FILE_EQUAL
 
-Esta asserção verifica se o primeiro arquivo $1 é igual ao segundo arquivo $2 utilizando a seguinte condicional do shell:
+Esta asserção verifica se o primeiro arquivo $1 é o mesmo arquivo $2 passado utilizando a seguinte condicional do shell (útil para verificar se $2 é um hardlink para $1 e vice-versa):
 
 ```sh
 [ "$1" -ef "$2" ]
 ```
 
-E daí retorna o status para a função TEST_UNITY, 0 se o primeiro arquivo for igual ao segundo e 1 se o primeiro arquivo não for igual ao segundo.
+E daí retorna o status para a função TEST_UNITY, 0 se o primeiro arquivo $1 for o mesmo arquivo em $2 e 1 se o primeiro arquivo $1 não for o mesmo arquivo em $2.
 
 [:arrow_up: Voltar ao topo](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
 
