@@ -15,6 +15,10 @@ source shellunity
 
 As funções serão carregadas e estarão disponíveis na memória no momento da execução do script com a suíte de testes.
 
+## Exemplos de uso
+
+Você encontrará exemplos de uso das funções e suítes de testes prontas na pasta 'shellunity/test'.
+
 ## Saída esperada
 
 A shellUnity é baseada no projeto [Unity](http://www.throwtheswitch.org/unity), um framework para testes unitários em C. A saída esperada para uma suíte de testes é semelhante a do Unity. A seguir um exemplo de saída esperada após rodar a suíte de testes:
