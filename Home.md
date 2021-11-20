@@ -5,7 +5,7 @@
 Esta biblioteca é um framework de testes unitários em Shell Script contém um conjunto de funções para teste unitário de scripts.
 São funções básicas para verificar igualdade entre variáveis do Shell e strings, bem como verificar se arquivos e diretórios existem e etc. 
 
-A shellUnity é baseada no projeto [Unity](http://www.throwtheswitch.org/unity), um framework para testes unitários em C. A saída esperada para uma suíte de testes é semelhante. A seguir um exemplo de saída esperada após rodar a suíte de testes:
+A shellUnity é baseada no projeto [Unity](http://www.throwtheswitch.org/unity), um framework para testes unitários em C. A saída esperada para uma suíte de testes é semelhante a do Unity. A seguir um exemplo de saída esperada após rodar a suíte de testes:
 
 ```
 ./test_example.sh 
