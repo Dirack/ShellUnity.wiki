@@ -3,7 +3,19 @@
 <img src="https://github.com/Dirack/shellUnity/blob/main/res/superuser-superhero.jpg" width=400>
 
 Esta biblioteca é um framework de testes unitários em Shell Script contém um conjunto de funções para teste unitário de scripts.
-São funções básicas para verificar igualdade entre variáveis do Shell e strings, bem como verificar se arquivos e diretórios existem e etc. 
+São funções básicas para verificar igualdade entre variáveis do Shell e strings, bem como verificar se arquivos e diretórios existem e etc.
+
+## Instalação
+
+A forma mais simples de utilizar a shellunity é chamando a biblioteca de funções no início do Shell Script:
+
+```sh
+source shellunity
+```
+
+As funções serão carregadas e estarão disponíveis na memória no momento da execução do script com a suíte de testes.
+
+## Saída esperada
 
 A shellUnity é baseada no projeto [Unity](http://www.throwtheswitch.org/unity), um framework para testes unitários em C. A saída esperada para uma suíte de testes é semelhante a do Unity. A seguir um exemplo de saída esperada após rodar a suíte de testes:
 
