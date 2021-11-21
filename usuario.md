@@ -48,4 +48,12 @@ Exibindo a mensagem e indicando que todos os testes passaram (mensagem padrão P
 ## Exemplos de uso
 
 Você encontrará mais exemplos de uso das funções da shellunity e suítes de testes prontas na pasta 'shellunity/test'.
-Basta dar permissão de execução aos scripts e rodar.
+Basta dar permissão de execução aos scripts da pasta, e rodar como no exemplo a seguir:
+
+```sh
+chmod +x script.sh
+./script.sh
+```
+
+Estes scripts são exemplos de uso das asserções disponíveis da biblioteca shellunity. Para uma documentação
+detalhada das asserções consulte o nosso [tutorial](https://github.com/Dirack/shellUnity/wiki/Tutorial)
