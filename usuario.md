@@ -47,7 +47,8 @@ Exibindo a mensagem e indicando que todos os testes passaram (mensagem padrão P
 
 ## Exemplos de uso
 
-Você encontrará mais exemplos de uso das funções da shellunity e suítes de testes prontas na pasta 'shellunity/test'.
+Você encontrará mais exemplos de uso das funções da shellunity e suítes de testes prontas na pasta
+[shellunity/test](https://github.com/Dirack/shellUnity/tree/main/test).
 Basta dar permissão de execução aos scripts da pasta, e rodar como no exemplo a seguir:
 
 ```sh
