@@ -20,4 +20,15 @@ source shellunity
 TEST_PASS
 ```
 
+## TEST_FAIL
+
+Esta asserção fará o contrário da asserção TEST_PASS, ou seja, fará um teste falhar ao ser chamada.  Basta utilizar como no
+exemplo a seguir, a primeira linha do script carrega a biblioteca a segunda linha faz um teste falhar:
+
+```sh
+source shellunity
+
+TEST_FAIL
+```
+
 ## TEST_ASSERT_EQUAL
