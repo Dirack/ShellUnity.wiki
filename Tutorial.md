@@ -32,3 +32,28 @@ TEST_FAIL
 ```
 
 ## TEST_ASSERT_EQUAL
+
+Esta asserção é utilizada para testar a igualdade entre dois números. Basta passar dois números para serem comparados pela
+função:
+
+```sh
+source shellunity
+
+TEST_ASSERT_EQUAL 10 10
+```
+
+Este teste irá passar pois o número 10 é igual a 10. Todavia, esta função é melhor utilizada para testar o retorno de funções.
+Exemplo, crie uma função SOMA que retorna a soma de dois números e em seguida teste o retorno da função:
+
+```sh
+source shellunity
+
+SOMA(){
+	RES=$(echo "$1+$2" | bc -l)
+	echo "$RES"
+}
+
+TEST_ASSERT_EQUAL 10 "$(SOMA 1 9)"
+```
+
+Este teste também irá passar, pois 10 é igual a soma de 1 mais 9.
