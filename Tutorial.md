@@ -57,3 +57,16 @@ TEST_ASSERT_EQUAL 10 "$(SOMA 1 9)"
 ```
 
 Este teste também irá passar, pois 10 é igual a soma de 1 mais 9.
+
+## TEST_MESSAGE
+
+Esta asserção serve para exibir uma mensagem qualquer na tela do terminal durante a execução dos testes.
+A sua utilização é trivial, basta utilizar:
+
+```sh
+source shellunity
+
+TEST_MESSAGE "Mensagem qualquer"
+```
+
+Para exibir a frase "Mensagem qualquer" na tela do terminal.
