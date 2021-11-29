@@ -70,3 +70,25 @@ TEST_MESSAGE "Mensagem qualquer"
 ```
 
 Para exibir a frase "Mensagem qualquer" na tela do terminal.
+
+## TEST_PASS_MESSAGE
+
+Esta asserção faz o teste passar, exatamente como a asserção TEST_PASS, e exibe uma mensagem na tela do terminal.
+Exemplo, utilize o script a seguir para fazer o teste passar e exibir a mensagem "Mensagem teste passou":
+
+```sh
+source shellunity
+
+TEST_PASS_MESSAGE "Mensagem teste passou"
+```
+
+## TEST_FAIL_MESSAGE
+
+Esta asserção faz o teste passar, exatamente como a asserção TEST_FAIL, e exibe uma mensagem na tela do terminal.
+Exemplo, utilize o script a seguir para fazer o teste passar e exibir a mensagem "Mensagem teste falhou":
+
+```sh
+source shellunity
+
+TEST_FAIL_MESSAGE "Mensagem teste falhou"
+```
