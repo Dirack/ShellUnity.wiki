@@ -6,6 +6,8 @@
   - [Tutorial (Quick start)](https://github.com/Dirack/shellUnity/wiki/usuario#tutorial-quick-start)
   - [Exemplos de uso](https://github.com/Dirack/shellUnity/wiki/usuario#exemplos-de-uso)
   - [Tutorial asserções](https://github.com/Dirack/shellUnity/wiki/Tutorial#tutorial---asser%C3%A7%C3%B5es-da-shellunity)
+    - [Asserções simples](https://github.com/Dirack/shellUnity/wiki/tutorial-geral#tutorial---asser%C3%A7%C3%B5es-simples)
+    - [Asserções de arquivos](https://github.com/Dirack/shellUnity/wiki/tutorial-arquivos#tutorial---asser%C3%A7%C3%B5es-de-arquivos)
 * [Documentação do desenvolvedor](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#documenta%C3%A7%C3%A3o-do-desenvolvedor)
   - [Variáveis globais](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#vari%C3%A1veis-globais)
   - [Principais funções](https://github.com/Dirack/shellUnity/wiki/desenvolvedor#principais-fun%C3%A7%C3%B5es)
