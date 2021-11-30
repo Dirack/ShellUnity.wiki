@@ -58,6 +58,25 @@ TEST_ASSERT_EQUAL 10 "$(SOMA 1 9)"
 
 Este teste também irá passar, pois 10 é igual a soma de 1 mais 9.
 
+## TEST_ASSERT_NOT_EQUAL
+
+Esta asserção verifica a diferença entre os dois valores passados como argumento. É o oposto de TEST_ASSERT_EQUAL, ou seja,
+serve para verificar se os valores são diferentes.
+Exemplo, crie uma função SOMA que retorna a soma de dois números e em seguida teste o retorno da função:
+
+```sh
+source shellunity
+
+SOMA(){
+	RES=$(echo "$1+$2" | bc -l)
+	echo "$RES"
+}
+
+TEST_ASSERT_NOT_EQUAL 10 "$(SOMA 1 1)"
+```
+
+Este teste também irá passar, pois 10 é diferente da soma de 1 mais 1.
+
 ## TEST_MESSAGE
 
 Esta asserção serve para exibir uma mensagem qualquer na tela do terminal durante a execução dos testes.
@@ -92,3 +111,4 @@ source shellunity
 
 TEST_FAIL_MESSAGE "Mensagem teste falhou"
 ```
+
