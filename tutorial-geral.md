@@ -103,3 +103,26 @@ source shellunity
 TEST_FAIL_MESSAGE "Mensagem teste falhou"
 ```
 
+## TEST_ASSERT_TRUE
+
+Esta asserção verifica se a condição passada através de uma string é verdadeira. Utilize como no exemplo a seguir:
+
+```sh
+source shellunity
+
+TEST_ASSERT_TRUE "2==2"
+```
+
+Este teste irá passar, pois 2 é igual a 2.
+
+## TEST_ASSERT_FALSE
+
+Esta asserção verifica se a condição passada através de uma string é falsa. Utilize como no exemplo a seguir:
+
+```sh
+source shellunity
+
+TEST_ASSERT_FALSE "2==3"
+```
+
+Este teste irá passar, pois 2 é diferente de 3. Portanto a condição passada, 2 igual a 3, é falsa.
