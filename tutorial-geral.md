@@ -126,3 +126,15 @@ TEST_ASSERT_FALSE "2==3"
 ```
 
 Este teste irá passar, pois 2 é diferente de 3. Portanto a condição passada, 2 igual a 3, é falsa.
+
+## TEST_ASSERT_EQUAL_STRING
+
+Esta asserção verifica a igualdade entre duas strings. Utilize como no exemplo
+
+```sh
+source shellunity
+
+TEST_ASSERT_EQUAL_STRING "Rodolfo" "Rodolfo"
+```
+
+Este teste irá passar, pois a string "Rodolfo" é igual a string "Rodolfo".
