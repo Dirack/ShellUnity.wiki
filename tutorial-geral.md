@@ -138,3 +138,19 @@ TEST_ASSERT_EQUAL_STRING "Rodolfo" "Rodolfo"
 ```
 
 Este teste irá passar, pois a string "Rodolfo" é igual a string "Rodolfo".
+
+## TEST_IGNORE on/off
+
+A shellunity utiliza chaves para ligar e desligar a suíte de testes. Basta passar o parâmetro 'on' para TEST_IGNORE para ligar a
+chave, e todos os testes a partir desta linha serão ignorados. Para desligar a chave e passar a realizar os testes, basta passar
+o parâmetro 'off' para TEST_IGNORE. Como no exemplo a seguir,
+os testes que estiverem entre as chaves 'TEST_IGNORE on' e 'TEST_IGNORE off' serão ignorados:
+
+```sh
+source shellunity
+
+TEST_IGNORE on # Ligar a chave para ignorar testes
+TEST_PASS
+TEST_FAIL
+TEST_IGNORE off # Desligar a chave para ignorar testes
+```
