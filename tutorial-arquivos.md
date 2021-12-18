@@ -25,3 +25,33 @@ TEST_DIR_FIND "dir"
 ```
 
 Neste exemplo, a asserção verifica se o diretório "dir" existe no diretório atual.
+
+## TEST_FILE_X
+
+Esta asserção verifica se o arquivo tem permissão de execução. Basta utilizar como no exemplo a seguir:
+
+```sh
+source shellunity
+
+TEST_FILE_X "test_file.sh"
+```
+
+## TEST_FILE_R
+
+Esta asserção verifica se o arquivo tem permissão de leitura. Basta utilizar como no exemplo a seguir:
+
+```sh
+source shellunity
+
+TEST_FILE_R "test_file.sh"
+```
+
+## TEST_FILE_W
+
+Esta asserção verifica se o arquivo tem permissão de escrita. Basta utilizar como no exemplo a seguir:
+
+```sh
+source shellunity
+
+TEST_FILE_W "test_file.sh"
+```
