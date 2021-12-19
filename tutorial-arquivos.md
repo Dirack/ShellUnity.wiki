@@ -68,3 +68,10 @@ TEST_ISATTY "0"
 TEST_ISATTY "1"
 TEST_ISATTY "2"
 ```
+
+O valor passado corresponde ao file descriptor (um número inteiro que identifica a stream de dados ou arquivo em sistemas
+operacionais unix). Os valores padrão para ​​para stdin, stdout,e stderr:
+
+- 0 : stdin
+- 1 : stdout
+- 2 : stderr
