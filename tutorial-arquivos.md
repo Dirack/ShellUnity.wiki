@@ -75,3 +75,17 @@ operacionais unix). Os valores padrão para ​​para stdin, stdout,e stderr:
 - 0 : stdin
 - 1 : stdout
 - 2 : stderr
+
+# Verificar se o arquivo é mais velho, mais novo e se é igual
+TEST_FILE_NEWER "$TMPFILE" "test_file.sh"
+TEST_FILE_OLDER "test_file.sh" "$TMPFILE"
+TEST_FILE_EQUAL "$TMPFILE" "$TMPFILE"
+
+# Verificar arquivo vazio
+TEST_FILE_EMPTY "$TMPEMPTYFILE"
+
+####### Estes testes irão falhar ##########
+
+# Verificar se arquivos e diretórios existem
+TEST_FILE_FIND  "naoExisteFile.txt"
+TEST_DIR_FIND "naoExisteDir"
