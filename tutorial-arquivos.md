@@ -84,7 +84,7 @@ exemplo:
 ```sh
 source shellunity
 
-TEST_FILE_NEWER "$TMPFILE" "test_file.sh"
+TEST_FILE_NEWER "primeiro.sh" "segundo.sh"
 ```
 
 
@@ -111,11 +111,12 @@ source shellunity
 TEST_FILE_EQUAL "primeiro.sh" "segundo.sh"
 ```
 
-# Verificar arquivo vazio
-TEST_FILE_EMPTY "$TMPEMPTYFILE"
+## TEST_FILE_EMPTY
 
-####### Estes testes irão falhar ##########
+Esta asserção serve para verificar se o arquivo passado está vazio. Basta utilizar:
 
-# Verificar se arquivos e diretórios existem
-TEST_FILE_FIND  "naoExisteFile.txt"
-TEST_DIR_FIND "naoExisteDir"
+```sh
+source shellunity
+
+TEST_FILE_EMPTY "arquivovazio.txt"
+```
