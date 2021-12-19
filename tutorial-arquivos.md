@@ -55,3 +55,16 @@ source shellunity
 
 TEST_FILE_W "test_file.sh"
 ```
+
+## TEST_ISATTY
+
+Esta asserção é utilizada para verificar se a stream de dados passada está conectada a um terminal. Para verificar
+se a stdin, a stdout e a stderr estão conectadas a um terminal, respectivamente, utilize como no exemplo a seguir:
+
+```sh
+source shellunity
+
+TEST_ISATTY "0"
+TEST_ISATTY "1"
+TEST_ISATTY "2"
+```
