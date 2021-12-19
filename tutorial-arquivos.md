@@ -76,10 +76,40 @@ operacionais unix). Os valores padrão para ​​para stdin, stdout,e stderr:
 - 1 : stdout
 - 2 : stderr
 
-# Verificar se o arquivo é mais velho, mais novo e se é igual
+## TEST_FILE_NEWER
+
+Esta asserção serve para verificar se o primeiro arquivo passado é mais novo que o segundo. Basta utilizar como no
+exemplo:
+
+```sh
+source shellunity
+
 TEST_FILE_NEWER "$TMPFILE" "test_file.sh"
-TEST_FILE_OLDER "test_file.sh" "$TMPFILE"
-TEST_FILE_EQUAL "$TMPFILE" "$TMPFILE"
+```
+
+
+## TEST_FILE_OLDER
+
+Esta asserção serve para verificar se o primeiro arquivo passado é mais velho que o segundo. Basta utilizar como no
+exemplo:
+
+```sh
+source shellunity
+
+TEST_FILE_OLDER "primeiro.sh" "segundo.sh"
+```
+
+## TEST_FILE_EQUAL
+
+Esta asserção serve para verificar se o primeiro arquivo passado igual ao segundo (tem o mesmo conteúdo,
+são arquivos idênticos com nomes de arquivo diferentes ou iguais). Basta utilizar como no
+exemplo:
+
+```sh
+source shellunity
+
+TEST_FILE_EQUAL "primeiro.sh" "segundo.sh"
+```
 
 # Verificar arquivo vazio
 TEST_FILE_EMPTY "$TMPEMPTYFILE"
