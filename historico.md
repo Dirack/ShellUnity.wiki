@@ -7,13 +7,13 @@ e este projeto utiliza o [Semantic Versioning (versionamento semântico))](https
 
 ## UNRELEASED - Contribua com a próxima versão
 
-## [v1.1.0](https://github.com/Dirack/vfsa/compare/v1.0.0...develop/1.1.0) - 2021-01-25
+## [v1.0.0](https://github.com/Dirack/ShellUnity/issues)
 
 ## RELEASED
 
-## [v1.0.0](https://github.com/Dirack/vfsa/releases/tag/v1.0) (Beta) - 2021-01-25
+## [v0.1.0-beta.1](https://github.com/Dirack/ShellUnity/releases/tag/v0.1.0-beta.1) (Beta) - 2022-04-20
 
 ### Adicionado
 
 - Este histórico.
-- Principais assertions
+- Principais asserções
