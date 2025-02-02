@@ -11,6 +11,12 @@ e este projeto utiliza o [Semantic Versioning (versionamento semântico))](https
 
 ## RELEASED
 
+## [v0.2.0](https://github.com/Dirack/ShellUnity/releases/tag/v0.2.0) (Beta) - 2025-02-02
+
+### Adicionado
+
+- Infraestrutura de CI/CD no Github Actions
+
 ## [v0.1.0-beta.1](https://github.com/Dirack/ShellUnity/releases/tag/v0.1.0-beta.1) (Beta) - 2022-04-20
 
 ### Adicionado
